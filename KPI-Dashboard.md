@@ -1,1 +1,0 @@
-![](![Excel KPI Dashboard 2](https://user-images.githubusercontent.com/95643714/147053194-2b97d40c-99f9-4f78-87e3-d0a7b746a630.png))
